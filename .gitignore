@@ -1,0 +1,5 @@
+.env
+config.yaml
+iot-openclaw
+*.log
+dist/
